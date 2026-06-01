@@ -1,0 +1,10 @@
+# Tell GitHub Linguist to ignore static resources so Groovy shows as primary language
+src/main/resources/** linguist-vendored
+src/main/resources/css/** linguist-vendored
+src/main/resources/js/** linguist-vendored
+src/main/resources/fonts/** linguist-vendored
+src/main/resources/img/** linguist-vendored
+src/main/resources/style/** linguist-vendored
+*.css linguist-vendored
+*.html linguist-vendored
+*.js linguist-vendored
